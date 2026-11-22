@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.test-output/
+.browser-build/
+evidence/
+__pycache__/
+*.pyc
+.env
+.env.*

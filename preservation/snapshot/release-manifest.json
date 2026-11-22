@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "assets/qr/home-qr.png",
+      "bytes": 1719,
+      "sha256": "e943855acba87900564e7f9c7fde9e1255240cf1f71ceff86020d7e958f7307b"
+    },
+    {
+      "path": "assets/qr/services-qr.png",
+      "bytes": 2332,
+      "sha256": "2c77d0536b84dd131669d0880bab7f692452079bf6f98aa4d80d23cd9c957d77"
+    },
+    {
+      "path": "assets/qr/home-qr.svg",
+      "bytes": 10490,
+      "sha256": "77633631df9a7335bac0efefcc73818547de788d04452e26362320ae77c1596f"
+    },
+    {
+      "path": "assets/qr/services-qr.svg",
+      "bytes": 12468,
+      "sha256": "04aa415f10ee7fa6539ac7fd990ff773789a589a77078e3310c49c79eb2e5a11"
+    },
+    {
+      "path": "assets/showcase/hangjian.webp",
+      "bytes": 9304,
+      "sha256": "339140cfb7d9f4448d33ccaf1a8f3e7df796e49277cc18418651ecb1057fdad2"
+    },
+    {
+      "path": "assets/showcase/gathered-scenes.webp",
+      "bytes": 34198,
+      "sha256": "42d42ecc3496bd25e3e8a1989c32f80141a170d6819a9badb33bf475cabe48b9"
+    },
+    {
+      "path": "assets/contact/contact-qq-qr.png",
+      "bytes": 115811,
+      "sha256": "d67db0912c13df20914625c11b92e29eb0cfb4f387bbfe6b449b122a73824072"
+    },
+    {
+      "path": "templates/ram-admin/01-login-desktop.png",
+      "bytes": 15183,
+      "sha256": "df7098ed2fab3bb7fa3eb2e5f5126a63719dc0575be9ff9683ccc29ce033a662"
+    },
+    {
+      "path": "templates/ram-admin/02-dashboard-desktop.png",
+      "bytes": 33661,
+      "sha256": "69ada1e4f3fb37ddddbda3b1a14f5118c0a4bdce628305cebe054abd7dd7008d"
+    },
+    {
+      "path": "templates/ram-admin/03-users-desktop.png",
+      "bytes": 55505,
+      "sha256": "88f7de9ac99db556cb7f9366ab6f10e3e52f2af29bc9e589c919b209726dd6c1"
+    },
+    {
+      "path": "templates/ram-admin/04-roles-desktop.png",
+      "bytes": 42251,
+      "sha256": "92b6ad2cb30f06afc8b35fc2bc0c6037db98d08f21b36b0b6279237d8bc4cb1f"
+    },
+    {
+      "path": "templates/ram-admin/05-approvals-desktop.png",
+      "bytes": 27866,
+      "sha256": "a15c54128e7603e546b39ddd8920f17941c9cc6df9a2067efa01e7d83c5a87f3"
+    },
+    {
+      "path": "templates/ram-admin/06-dashboard-mobile.png",
+      "bytes": 20004,
+      "sha256": "10b425dfee2875f2bc70fd214a0ecc8e5450ec83c2fa48b2c21462c7d2c9abf1"
+    },
+    {
+      "path": "templates/ram-admin/gallery.css",
+      "bytes": 1555,
+      "sha256": "e93ddcd41213773f8636cde786455a3511e6bfcb12fbc2b7bac395f3fc744401"
+    },
+    {
+      "path": "templates/ram-admin/gallery.js",
+      "bytes": 1925,
+      "sha256": "4a454ec3b5d2b50768ae2c9e485e110f0d7eada36005177aad7efb9c815d2de0"
+    },
+    {
+      "path": "templates/ram-admin/index.html",
+      "bytes": 1215,
+      "sha256": "7634e5ccb5d57f27e604ef8b94432bc62939a0e8d4939e6dd472b838e64a00ff"
+    },
+    {
+      "path": "templates/ram-admin/NOTICE.html",
+      "bytes": 1156,
+      "sha256": "c3a3e652cdc9d0905d965bcb8abf1ee9420e11b065bfb01ea5201b392d6f5048"
+    },
+    {
+      "path": "templates/ram-admin/SOURCE.json",
+      "bytes": 3047,
+      "sha256": "a78d0623f52183ff6e7b917c78841a5af6a0f51f043a1d629981ff9054cbcb55"
+    },
+    {
+      "path": "index.html",
+      "bytes": 15699,
+      "sha256": "839bf4d07921e28a25a8a4451b1e1b416a20cf7142ef4fce88ee20b724d92393"
+    },
+    {
+      "path": "services.html",
+      "bytes": 10968,
+      "sha256": "6701bc968d0dcf123db7beb605c9b5e0045a37c21f42418c7fe1cc5318e84c84"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 25901,
+      "sha256": "6671a84084f3cf90fcfc8d6fffcde012e0bb9cc998c93af6ec976e0ba07fd449"
+    },
+    {
+      "path": "catalog.js",
+      "bytes": 28664,
+      "sha256": "327026a6e75eff74b4ab922542869e32b8f4c9bd6aae19a55c75423c646b9e7c"
+    },
+    {
+      "path": "core.js",
+      "bytes": 1013,
+      "sha256": "bd772d3b43a66507ce7c0ad6b65ba2c4c7e2ab1156b93a235c34fbd3efa07b3b"
+    },
+    {
+      "path": "app.js",
+      "bytes": 8569,
+      "sha256": "f49883c2c18b5b0f4a668748e6740ce94ebada3b9d9c403f2b79d970113c03cc"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "templates/ATTRIBUTION.html",
+      "bytes": 3707,
+      "sha256": "0bd9178062dec8122653d31dae700edbff5fc39739c10214671213fcb4c180e0"
+    },
+    {
+      "path": "templates/blog/LICENSE",
+      "bytes": 1087,
+      "sha256": "cba8bf8218f65922a895819b0d87e3ff15db0f2d1e43f699c153f06eb259ad10"
+    },
+    {
+      "path": "templates/blog/index.html",
+      "bytes": 4670,
+      "sha256": "a89c179820697dbbde45b2a391e0603d07aa586a8d4ef29883c2885f5883d8df"
+    },
+    {
+      "path": "templates/business/LICENSE",
+      "bytes": 1112,
+      "sha256": "a34edbab424cfd5a4695922c735e0513a51ed7580864f4bc19db5a05a9a2f0c9"
+    },
+    {
+      "path": "templates/business/index.html",
+      "bytes": 4023,
+      "sha256": "f4213fdf1d923b1d2b46f3ef7faaedc7fb140b65b57a8dd6044cf6dc2084243e"
+    },
+    {
+      "path": "templates/community/LICENSE",
+      "bytes": 1112,
+      "sha256": "a34edbab424cfd5a4695922c735e0513a51ed7580864f4bc19db5a05a9a2f0c9"
+    },
+    {
+      "path": "templates/community/index.html",
+      "bytes": 4150,
+      "sha256": "a574a9345ef646f0908d14759fdd0b974f6e93f7d415287dfa04784141e01061"
+    },
+    {
+      "path": "templates/cover.svg",
+      "bytes": 855,
+      "sha256": "2b633ab732d5e7b7aa58c109638fca03049d74940d277a9b14834082a4ba1a89"
+    },
+    {
+      "path": "templates/landing/LICENSE",
+      "bytes": 1112,
+      "sha256": "a34edbab424cfd5a4695922c735e0513a51ed7580864f4bc19db5a05a9a2f0c9"
+    },
+    {
+      "path": "templates/landing/index.html",
+      "bytes": 4066,
+      "sha256": "7e9b679795691f2de74942d45bd057f781fd6299affe8beee8a74cc50277c810"
+    },
+    {
+      "path": "templates/portfolio/LICENSE",
+      "bytes": 1093,
+      "sha256": "0b69b291f0ee3722262591d4366d89348b58fab960d2517fc841ff210bf92a96"
+    },
+    {
+      "path": "templates/portfolio/index.html",
+      "bytes": 4355,
+      "sha256": "f44ae135b1d2d1109087e01f484606eeb3401767dc25793e9cd7e1b2e89e5962"
+    }
+  ]
+}

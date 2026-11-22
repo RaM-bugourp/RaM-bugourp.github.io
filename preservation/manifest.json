@@ -1,0 +1,277 @@
+{
+  "repository": "RaM-bugourp/RaM-bugourp.github.io",
+  "commit": "750d265ce4a0c5cec4152e77f75aa9130193ccbb",
+  "tree": "b7fe6806d9a5b0122bd5cc62109fc377339221ad",
+  "verifiedAt": "2026-11-21T10:09:15.592608+00:00",
+  "blobCount": 38,
+  "treeCount": 12,
+  "allGitSha1Verified": true,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "mode": "100644",
+      "size": 0,
+      "gitSha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app.js",
+      "mode": "100644",
+      "size": 8569,
+      "gitSha1": "04f1f1d65109ea1c18a7b72d9805c81beb17deee",
+      "sha256": "f49883c2c18b5b0f4a668748e6740ce94ebada3b9d9c403f2b79d970113c03cc"
+    },
+    {
+      "path": "assets/contact/contact-qq-qr.png",
+      "mode": "100644",
+      "size": 115811,
+      "gitSha1": "5a6803dbdfaad3ece3b6f9a62bdf05d75fa3e153",
+      "sha256": "d67db0912c13df20914625c11b92e29eb0cfb4f387bbfe6b449b122a73824072"
+    },
+    {
+      "path": "assets/qr/home-qr.png",
+      "mode": "100644",
+      "size": 1719,
+      "gitSha1": "5ecf5bf1b5a25f6c89dd3e74e368900d7c49743a",
+      "sha256": "e943855acba87900564e7f9c7fde9e1255240cf1f71ceff86020d7e958f7307b"
+    },
+    {
+      "path": "assets/qr/home-qr.svg",
+      "mode": "100644",
+      "size": 10490,
+      "gitSha1": "0a26c8f2134dcac3d0b81ef7bbd736ff0767a048",
+      "sha256": "77633631df9a7335bac0efefcc73818547de788d04452e26362320ae77c1596f"
+    },
+    {
+      "path": "assets/qr/services-qr.png",
+      "mode": "100644",
+      "size": 2332,
+      "gitSha1": "8e282cc3f7f23aaf78061864563102f33fe1e94d",
+      "sha256": "2c77d0536b84dd131669d0880bab7f692452079bf6f98aa4d80d23cd9c957d77"
+    },
+    {
+      "path": "assets/qr/services-qr.svg",
+      "mode": "100644",
+      "size": 12468,
+      "gitSha1": "40837ce9ca0f57e362c2a15c42ee8d3ad4df3dc5",
+      "sha256": "04aa415f10ee7fa6539ac7fd990ff773789a589a77078e3310c49c79eb2e5a11"
+    },
+    {
+      "path": "assets/showcase/gathered-scenes.webp",
+      "mode": "100644",
+      "size": 34198,
+      "gitSha1": "03b5a4b5e2a506ee45b307952d45c46c09c99641",
+      "sha256": "42d42ecc3496bd25e3e8a1989c32f80141a170d6819a9badb33bf475cabe48b9"
+    },
+    {
+      "path": "assets/showcase/hangjian.webp",
+      "mode": "100644",
+      "size": 9304,
+      "gitSha1": "c84f7eba406d45983f9ad854731e2bc25f54ed5f",
+      "sha256": "339140cfb7d9f4448d33ccaf1a8f3e7df796e49277cc18418651ecb1057fdad2"
+    },
+    {
+      "path": "catalog.js",
+      "mode": "100644",
+      "size": 28664,
+      "gitSha1": "1cd7b98e3d0b84552a511aed24a716b14d7a0d2b",
+      "sha256": "327026a6e75eff74b4ab922542869e32b8f4c9bd6aae19a55c75423c646b9e7c"
+    },
+    {
+      "path": "core.js",
+      "mode": "100644",
+      "size": 1013,
+      "gitSha1": "85161fbb10a6eef00a28d6a5d5aa45cfe8e5c935",
+      "sha256": "bd772d3b43a66507ce7c0ad6b65ba2c4c7e2ab1156b93a235c34fbd3efa07b3b"
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "size": 15699,
+      "gitSha1": "4d77d59cc7b84c76d6fed7303170bed7b7570b92",
+      "sha256": "839bf4d07921e28a25a8a4451b1e1b416a20cf7142ef4fce88ee20b724d92393"
+    },
+    {
+      "path": "release-manifest.json",
+      "mode": "100644",
+      "size": 6012,
+      "gitSha1": "52eadb35e5d29b671346ff80f7794ed4db5ed30a",
+      "sha256": "f49aac3a616ea8079fa1d858ebb0b359040319b207b66a1e1879baf91b882569"
+    },
+    {
+      "path": "services.html",
+      "mode": "100644",
+      "size": 10968,
+      "gitSha1": "b0acbfffb7058e1016cfc24de0eaf21cca969077",
+      "sha256": "6701bc968d0dcf123db7beb605c9b5e0045a37c21f42418c7fe1cc5318e84c84"
+    },
+    {
+      "path": "styles.css",
+      "mode": "100644",
+      "size": 25901,
+      "gitSha1": "0f689d442d57b76ca9d3bfac5f49855eec4a4dad",
+      "sha256": "6671a84084f3cf90fcfc8d6fffcde012e0bb9cc998c93af6ec976e0ba07fd449"
+    },
+    {
+      "path": "templates/ATTRIBUTION.html",
+      "mode": "100644",
+      "size": 3707,
+      "gitSha1": "9d558d78db1cad35f90975f373dc56635e811aff",
+      "sha256": "0bd9178062dec8122653d31dae700edbff5fc39739c10214671213fcb4c180e0"
+    },
+    {
+      "path": "templates/blog/LICENSE",
+      "mode": "100644",
+      "size": 1087,
+      "gitSha1": "9fd605b78e3a03de76ed8bb5646cde2bf584ac50",
+      "sha256": "cba8bf8218f65922a895819b0d87e3ff15db0f2d1e43f699c153f06eb259ad10"
+    },
+    {
+      "path": "templates/blog/index.html",
+      "mode": "100644",
+      "size": 4670,
+      "gitSha1": "5db2fb58e901fe8f2498a6812e29a1eea9b5b416",
+      "sha256": "a89c179820697dbbde45b2a391e0603d07aa586a8d4ef29883c2885f5883d8df"
+    },
+    {
+      "path": "templates/business/LICENSE",
+      "mode": "100644",
+      "size": 1112,
+      "gitSha1": "532a84b64abe513f9bbc83aa150060f882b9ed1f",
+      "sha256": "a34edbab424cfd5a4695922c735e0513a51ed7580864f4bc19db5a05a9a2f0c9"
+    },
+    {
+      "path": "templates/business/index.html",
+      "mode": "100644",
+      "size": 4023,
+      "gitSha1": "4571858c8eff164c372a3ae89d1554334babe2c4",
+      "sha256": "f4213fdf1d923b1d2b46f3ef7faaedc7fb140b65b57a8dd6044cf6dc2084243e"
+    },
+    {
+      "path": "templates/community/LICENSE",
+      "mode": "100644",
+      "size": 1112,
+      "gitSha1": "532a84b64abe513f9bbc83aa150060f882b9ed1f",
+      "sha256": "a34edbab424cfd5a4695922c735e0513a51ed7580864f4bc19db5a05a9a2f0c9"
+    },
+    {
+      "path": "templates/community/index.html",
+      "mode": "100644",
+      "size": 4150,
+      "gitSha1": "0017f919cb868e6fd8e4b2a95d87ad9b09620333",
+      "sha256": "a574a9345ef646f0908d14759fdd0b974f6e93f7d415287dfa04784141e01061"
+    },
+    {
+      "path": "templates/cover.svg",
+      "mode": "100644",
+      "size": 855,
+      "gitSha1": "8b1da9e9a3f0d3a85c761031f744ec0b7e7b1c76",
+      "sha256": "2b633ab732d5e7b7aa58c109638fca03049d74940d277a9b14834082a4ba1a89"
+    },
+    {
+      "path": "templates/landing/LICENSE",
+      "mode": "100644",
+      "size": 1112,
+      "gitSha1": "532a84b64abe513f9bbc83aa150060f882b9ed1f",
+      "sha256": "a34edbab424cfd5a4695922c735e0513a51ed7580864f4bc19db5a05a9a2f0c9"
+    },
+    {
+      "path": "templates/landing/index.html",
+      "mode": "100644",
+      "size": 4066,
+      "gitSha1": "9acb3a92b6398800ed21d305a20051bc9c4359aa",
+      "sha256": "7e9b679795691f2de74942d45bd057f781fd6299affe8beee8a74cc50277c810"
+    },
+    {
+      "path": "templates/portfolio/LICENSE",
+      "mode": "100644",
+      "size": 1093,
+      "gitSha1": "58b35f3ad77c0aef785c977a07badf13d0c8e45b",
+      "sha256": "0b69b291f0ee3722262591d4366d89348b58fab960d2517fc841ff210bf92a96"
+    },
+    {
+      "path": "templates/portfolio/index.html",
+      "mode": "100644",
+      "size": 4355,
+      "gitSha1": "f6a75146c6c29457c269a6456f147e9ee81aac77",
+      "sha256": "f44ae135b1d2d1109087e01f484606eeb3401767dc25793e9cd7e1b2e89e5962"
+    },
+    {
+      "path": "templates/ram-admin/01-login-desktop.png",
+      "mode": "100644",
+      "size": 15183,
+      "gitSha1": "e25270081d7cf284b44d2c45fe42501058173967",
+      "sha256": "df7098ed2fab3bb7fa3eb2e5f5126a63719dc0575be9ff9683ccc29ce033a662"
+    },
+    {
+      "path": "templates/ram-admin/02-dashboard-desktop.png",
+      "mode": "100644",
+      "size": 33661,
+      "gitSha1": "1de0cd50dfbc4696f6441dadd562c7b56ad68761",
+      "sha256": "69ada1e4f3fb37ddddbda3b1a14f5118c0a4bdce628305cebe054abd7dd7008d"
+    },
+    {
+      "path": "templates/ram-admin/03-users-desktop.png",
+      "mode": "100644",
+      "size": 55505,
+      "gitSha1": "5cf826a04e0c0aa78a2f686a678aa4adc93817ae",
+      "sha256": "88f7de9ac99db556cb7f9366ab6f10e3e52f2af29bc9e589c919b209726dd6c1"
+    },
+    {
+      "path": "templates/ram-admin/04-roles-desktop.png",
+      "mode": "100644",
+      "size": 42251,
+      "gitSha1": "300b63ff1c3ec97b58d433a6d8998969fd0cfd06",
+      "sha256": "92b6ad2cb30f06afc8b35fc2bc0c6037db98d08f21b36b0b6279237d8bc4cb1f"
+    },
+    {
+      "path": "templates/ram-admin/05-approvals-desktop.png",
+      "mode": "100644",
+      "size": 27866,
+      "gitSha1": "c6b4a2455421efde4bfbc0fe9d71bfe809554ba5",
+      "sha256": "a15c54128e7603e546b39ddd8920f17941c9cc6df9a2067efa01e7d83c5a87f3"
+    },
+    {
+      "path": "templates/ram-admin/06-dashboard-mobile.png",
+      "mode": "100644",
+      "size": 20004,
+      "gitSha1": "ebd8643fc68b1364e2021e56773b688aa8a3e250",
+      "sha256": "10b425dfee2875f2bc70fd214a0ecc8e5450ec83c2fa48b2c21462c7d2c9abf1"
+    },
+    {
+      "path": "templates/ram-admin/NOTICE.html",
+      "mode": "100644",
+      "size": 1156,
+      "gitSha1": "7a6b217a77b8ae71b22aa3e5b3b3e32254483c0f",
+      "sha256": "c3a3e652cdc9d0905d965bcb8abf1ee9420e11b065bfb01ea5201b392d6f5048"
+    },
+    {
+      "path": "templates/ram-admin/SOURCE.json",
+      "mode": "100644",
+      "size": 3047,
+      "gitSha1": "bb4a0bc28d29aac47ae39fc97cbcaf4a959a74b7",
+      "sha256": "a78d0623f52183ff6e7b917c78841a5af6a0f51f043a1d629981ff9054cbcb55"
+    },
+    {
+      "path": "templates/ram-admin/gallery.css",
+      "mode": "100644",
+      "size": 1555,
+      "gitSha1": "0cd6415bbd698aac7cd145b897b0cdaeab1d77d6",
+      "sha256": "e93ddcd41213773f8636cde786455a3511e6bfcb12fbc2b7bac395f3fc744401"
+    },
+    {
+      "path": "templates/ram-admin/gallery.js",
+      "mode": "100644",
+      "size": 1925,
+      "gitSha1": "aa4f1118f00cb8a078f63ee7d8ec46e3e91a66c7",
+      "sha256": "4a454ec3b5d2b50768ae2c9e485e110f0d7eada36005177aad7efb9c815d2de0"
+    },
+    {
+      "path": "templates/ram-admin/index.html",
+      "mode": "100644",
+      "size": 1215,
+      "gitSha1": "89efcda645be751f7e07e88811989677a90363fb",
+      "sha256": "7634e5ccb5d57f27e604ef8b94432bc62939a0e8d4939e6dd472b838e64a00ff"
+    }
+  ]
+}

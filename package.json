@@ -1,0 +1,14 @@
+{
+  "name": "ram-personal-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "test:browser": "python tools/test_browser.py",
+    "new:post": "node tools/new-post.mjs",
+    "preview": "python tools/preview.py"
+  }
+}
