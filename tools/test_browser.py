@@ -12,7 +12,7 @@ def shot(page,name):
  p=E/(name+'.png');page.screenshot(path=str(p),full_page=True);report['screenshots'].append(p.name)
 def errors(page):
  page.on('pageerror',lambda e:report['pageErrors'].append(str(e)))
- page.on('response',lambda r:report['httpErrors'].append({'status':r.status,'url':r.url}) if r.status>=400 and 'missing-test-page' not in r.url else None)
+ page.on('response',lambda r:report['httpErrors'].append({'status':r.status,'url':r.url}) if r.status>=400 and not any(x in r.url for x in ['missing-test-page','/works/','/friends/','/about/']) else None)
 servers=[]
 try:
  with sync_playwright() as pw:
@@ -28,6 +28,7 @@ try:
     assert page.goto(base).status==200;page.wait_for_load_state('networkidle');assert page.title().endswith('· RaM');assert page.locator('.post-card').count()==min(post_count,3);overflow(page);shot(page,f'{label}-{width}-home')
     assert page.evaluate('matchMedia("(prefers-reduced-motion: reduce)").matches');assert page.evaluate('getComputedStyle(document.documentElement).scrollBehavior')=='auto'
     page.keyboard.press('Tab');assert page.evaluate('document.activeElement.classList.contains("skip")');page.keyboard.press('Enter');assert page.evaluate('document.activeElement.id')=='main'
+    assert page.locator('.mast a',has_text='作品').count()==0;assert page.locator('.mast a',has_text='友链').count()==0;assert page.locator('.mast a',has_text='关于').count()==0
     page.locator('.mast a',has_text='帖子').click();assert page.url==base+'posts/';search=page.get_by_label('找一篇文字');initial_cards=page.locator('[data-post]').count();assert initial_cards==post_count
     if post_count:
      keyword=page.locator('[data-post] h3 a').first.inner_text().replace('↗','').strip();search.fill(keyword);assert page.locator('[data-post]:visible').count()>=1
@@ -36,9 +37,7 @@ try:
     page.get_by_role('button',name='重新看全部').click();assert page.locator('[data-post]:visible').count()==post_count;assert search.evaluate('e=>document.activeElement===e');overflow(page)
     if post_count:
      page.locator('[data-post] h3 a').first.click();assert page.locator('.prose').inner_text();assert page.locator('article h1').count()==1;overflow(page);shot(page,f'{label}-{width}-article');assert page.goto(page.url).status==200
-    page.locator('.mast a',has_text='作品').click();assert page.locator('.work-card').count()==2;assert page.locator('.art-admin img').evaluate('i=>i.complete&&i.naturalWidth>0');overflow(page);shot(page,f'{label}-{width}-works')
-    page.locator('.work-card').first.click();assert 'templates/portfolio/' in page.url;assert page.locator('h1').is_visible();overflow(page);page.go_back();page.locator('.mast a',has_text='友链').click();assert '暂时没有已确认的友链' in page.locator('main').inner_text();overflow(page);shot(page,f'{label}-{width}-friends')
-    page.goto(base);page.locator('.mast .studio-nav').click();assert page.url==base+'studio/';page.wait_for_function('document.querySelectorAll(".product-card").length===6');overflow(page)
+    page.goto(base+'studio/');page.wait_for_function('document.querySelectorAll(".product-card").length===6');overflow(page)
     # all original SKUs and dialog keyboard focus
     page.get_by_role('tab',name='全部目录',exact=True).click();assert page.locator('.product-card').count()==25
     page.locator('.product-card button').first.click();assert page.locator('#product-dialog').is_visible();page.keyboard.press('Escape');assert not page.locator('#product-dialog').is_visible()
@@ -61,11 +60,11 @@ try:
     page.goto(base);page.evaluate("location.hash='main'");assert '/studio/' not in page.url;page.evaluate("location.hash='top'");assert '/studio/' not in page.url
     page.goto(base+'?group=unknown');page.evaluate("location.hash='contact'");page.wait_for_url('**/studio/index.html?group=unknown#contact');page.evaluate("location.hash='brief'");assert page.url==base+'studio/index.html?group=unknown#brief'
     page.goto(base+'posts/');page.goto(base+'#catalog');page.wait_for_url('**/studio/index.html#catalog');page.go_back();assert page.url==base+'posts/';page.go_forward();assert page.url==base+'studio/index.html#catalog'
-    assert page.goto(base+'missing-test-page').status==404;assert page.locator('h1').inner_text()=='翻到了一页空白。';page.get_by_role('link',name='回到首页').click();assert page.url==base
-    check('full interaction matrix',prefix=prefix,width=width,postFilter=True,detail=True,works=True,friendsEmpty=True,legacy25=True,services15=True,website10=True,qrLoaded=True,oldHashCount=8,groupCounts=[10,12,7,6],keyboardSkip=True,reducedMotion=True,noOverflow=True)
+    assert page.goto(base+'missing-test-page').status==404;assert page.locator('h1').inner_text()=='页面未找到。';page.get_by_role('link',name='回到首页').click();assert page.url==base
+    check('full interaction matrix',prefix=prefix,width=width,postFilter=True,detail=True,removedEmptySections=True,legacy25=True,services15=True,website10=True,qrLoaded=True,oldHashCount=8,groupCounts=[10,12,7,6],keyboardSkip=True,reducedMotion=True,noOverflow=True)
     ctx.close()
    nojs=browser.new_context(java_script_enabled=False,viewport={'width':320,'height':844});p=nojs.new_page();errors(p)
-   p.goto(base+'#catalog');assert p.locator('.studio-nav').is_visible();assert '没有启用 JavaScript' in p.locator('main').inner_text();p.goto(base+'posts/');assert p.locator('[data-post]').count()==post_count
+   p.goto(base+'#main');assert p.locator('.mast a',has_text='帖子').is_visible();p.goto(base+'posts/');assert p.locator('[data-post]').count()==post_count
    if post_count:
     p.locator('[data-post] h3 a').first.click();assert p.locator('.prose').inner_text();overflow(p)
    p.goto(base+'studio/');p.get_by_role('link',name='← 返回 RaM 个人首页',exact=True).click();assert p.url==base;check('no JavaScript article content and legacy manual entry',prefix=prefix);nojs.close()

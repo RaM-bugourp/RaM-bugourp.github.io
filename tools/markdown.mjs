@@ -2,7 +2,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 export const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function safeUrl(s){ if(/^(https?:|mailto:)/i.test(s)||/^(?![a-z][a-z0-9+.-]*:)[^\\\s]*$/i.test(s)) return esc(s); return '#unsafe-link'; }
-export function inline(s){ const tokens=[]; const t=v=>`\u0000${tokens.push(v)-1}\u0000`; let v=s.replace(/`([^`]+)`/g,(_,x)=>t('<code>'+esc(x)+'</code>')).replace(/\[([^\]]+)\]\(([^\s)]+)\)/g,(_,a,b)=>t(`<a href="${safeUrl(b)}">${esc(a)}</a>`)); v=esc(v).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/(?<!\*)\*([^*]+)\*(?!\*)/g,'<em>$1</em>'); return v.replace(/\u0000(\d+)\u0000/g,(_,i)=>tokens[+i]); }
+export function safeImageUrl(s){ if(/^(?![a-z][a-z0-9+.-]*:)[^\\\s]*$/i.test(s)) return esc(s); return '#unsafe-link'; }
+export function inline(s){ const tokens=[]; const t=v=>`\u0000${tokens.push(v)-1}\u0000`; let v=s.replace(/!\[([^\]]*)\]\(([^\s)]+)\)/g,(_,a,b)=>t(`<img src="${safeImageUrl(b)}" alt="${esc(a)}">`)).replace(/`([^`]+)`/g,(_,x)=>t('<code>'+esc(x)+'</code>')).replace(/\[([^\]]+)\]\(([^\s)]+)\)/g,(_,a,b)=>t(`<a href="${safeUrl(b)}">${esc(a)}</a>`)); v=esc(v).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/(?<!\*)\*([^*]+)\*(?!\*)/g,'<em>$1</em>'); return v.replace(/\u0000(\d+)\u0000/g,(_,i)=>tokens[+i]); }
 export function markdown(body){
  const out=[]; let para=[],list=[],code=null,codeLines=[];
  const flush=()=>{if(para.length){out.push('<p>'+inline(para.join(' '))+'</p>');para=[];}if(list.length){out.push('<ul>'+list.map(x=>'<li>'+inline(x)+'</li>').join('')+'</ul>');list=[];}};
