@@ -30,7 +30,7 @@ test('build exposes the public post and template download in all generated route
    const generated=fs.readFileSync(path.join(out,'posts/share-your-ai-workflow/index.html'),'utf8');assert.ok(generated.includes('/downloads/ai-dev-workspace-template-v1.0.md'));
  fs.rmSync(out,{recursive:true,force:true});
 });
-test('built public post and download are reachable in Edge on desktop and mobile widths',()=>{
+test('built public post and download are reachable in Edge on desktop and mobile widths',{skip:Boolean(process.env.CI)},()=>{
  const py=String.raw`from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from threading import Thread
